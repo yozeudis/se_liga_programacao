@@ -55,6 +55,17 @@ programa {
        leia(quantidadePessoas)
      }
 
+       }
 
+
+     escreva("\nFORMA DE PAGAMENTO:\n")
+     escreva("1 - Dinheiro\n")
+     escreva("2 - Cartao de Debito\n")
+     escreva("3 - Cartao de Credito\n")
+     escreva("4 - Pix\n")
+     escreva("0 - Cancelar\n")
+     escreva("Escolha: ")
+     leia(formaPagamento)
+   }
  }
-}
+
