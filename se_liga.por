@@ -35,6 +35,9 @@ programa {
      caso 5:
        escreva("Voce escolheu: Deadpool (22:00)\n")
        pare
+     caso 0:
+       escreva("Saindo...\n")
+       pare
 
 
 
