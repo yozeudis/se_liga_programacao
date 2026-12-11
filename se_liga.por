@@ -45,10 +45,11 @@ programa {
   // Se escolheu um filme válido, avança para a quantidade de pessoas e pagamento
 
      se (opcaoMenu >= 1 e opcaoMenu <= 5) {
-      
+
      escreva("Quantas pessoas vao ao cinema? (1 a ", limiteIngressos, "): ")
         leia(quantidadePessoas)
 
+     enquanto (quantidadePessoas < 1 ou quantidadePessoas > limiteIngressos) {
 
  }
 }
