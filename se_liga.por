@@ -23,6 +23,10 @@ programa {
           {
             caso 1: escreva("Voce escolheu: Vingadores era de ultron (14:00)\n") 
             pare
+
+            caso 2: escreva("Voce escolheu: Barbie (16:00)\n") 
+              pare
+
           }
 
 
