@@ -8,6 +8,19 @@ programa {
     inteiro formaPagamento = 0
     inteiro valorIngresso = 0
 
+            escreva("\n🍿 ESCOLHA O FILME: 🎥\n")
+        escreva("1  Vingadores era de ultron  (14:00)\n")
+        escreva("2 - Barbie (16:00)\n")
+        escreva("3 - hallowen a noite do teeror (18:00)\n")
+        escreva("4 - homen aranha 2  (20:00)\n")
+        escreva("5 - Deadpool (22:00)\n")
+        escreva("0 - Sair\n")
+        escreva("Digite sua opcao: ")
+        leia(opcaoMenu)
+
+        escolha (opcaoMenu)
+
+
 
   }
 }
