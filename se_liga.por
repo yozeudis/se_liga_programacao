@@ -51,5 +51,10 @@ programa {
 
      enquanto (quantidadePessoas < 1 ou quantidadePessoas > limiteIngressos) {
 
+             escreva("Invalido! Digite de 1 a ", limiteIngressos, ": ")
+       leia(quantidadePessoas)
+     }
+
+
  }
 }
