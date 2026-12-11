@@ -66,6 +66,8 @@ programa {
      escreva("0 - Cancelar\n")
      escreva("Escolha: ")
      leia(formaPagamento)
+
+     g
    }
  }
 
