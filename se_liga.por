@@ -10,7 +10,7 @@ programa {
    escreva("\n🍿 ESCOLHA O FILME: 🎥\n")
    escreva("1 - Vingadores era de ultron (14:00)\n")
    escreva("2 - Barbie (16:00)\n")
-   escreva("3 - hallowen a noite do teeror (18:00)\n")
+   escreva("3 - hallowen a noite do terror (18:00)\n")
    escreva("4 - homen aranha 2 (20:00)\n")
    escreva("5 - Deadpool (22:00)\n")
    escreva("0 - Sair\n")
@@ -38,9 +38,17 @@ programa {
      caso 0:
        escreva("Saindo...\n")
        pare
-
-
-
+     caso contrario:
+       escreva("Opcao invalida!\n")
    }
+   
+  // Se escolheu um filme válido, avança para a quantidade de pessoas e pagamento
+
+     se (opcaoMenu >= 1 e opcaoMenu <= 5) {
+      
+     escreva("Quantas pessoas vao ao cinema? (1 a ", limiteIngressos, "): ")
+        leia(quantidadePessoas)
+
+
  }
 }
