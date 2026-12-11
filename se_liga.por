@@ -20,6 +20,10 @@ programa {
 
         escolha (opcaoMenu)
 
+          {
+            caso 1: escreva("Voce escolheu: Vingadores era de ultron (14:00)\n") 
+            pare
+          }
 
 
   }
