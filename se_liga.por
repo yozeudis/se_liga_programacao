@@ -25,6 +25,9 @@ programa {
      caso 2:
        escreva("Voce escolheu: Barbie (16:00)\n")
        pare
+     caso 3:
+       escreva("Voce escolheu: hallowen a noite do teeror (18:00)\n")
+       pare
 
    }
  }
