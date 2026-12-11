@@ -67,7 +67,6 @@ programa {
      escreva("Escolha: ")
      leia(formaPagamento)
 
-     g
    }
  }
 
